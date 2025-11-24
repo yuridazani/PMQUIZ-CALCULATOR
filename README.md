@@ -6,7 +6,6 @@
 ---
 
 ### Tampilan Aplikasi
-*(Simpan screenshot kalkulator kamu di folder proyek, lalu ganti teks di bawah ini dengan nama filenya)*
 
 ![Tampilan Kalkulator](assets/screenshot_kalkulator.png)
 
